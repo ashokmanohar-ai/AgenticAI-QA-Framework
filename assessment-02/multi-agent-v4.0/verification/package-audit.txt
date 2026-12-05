@@ -1,0 +1,1 @@
+9 agent definitions; 39 skills; no predefined generated specs. Dependencies, runtime reports and .env excluded.

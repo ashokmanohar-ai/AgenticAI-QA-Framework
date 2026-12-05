@@ -1,0 +1,2 @@
+Copilot request failed. Check SDK installation, CLI login, model entitlement, network and enterprise policy.
+SDK status exit code: 1

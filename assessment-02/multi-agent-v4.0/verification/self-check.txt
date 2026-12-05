@@ -1,0 +1,164 @@
+
+> agenticai-qa-multi-agent@4.0.0 check
+> node --test verification/*.test.cjs
+
+TAP version 13
+# Subtest: catalog contains nine distinct mapped roles; skills and agent definition files exist
+ok 1 - catalog contains nine distinct mapped roles; skills and agent definition files exist
+  ---
+  duration_ms: 1.808664
+  type: 'test'
+  ...
+# Subtest: immutable plan requires both approvals, and is consumed once; Explorer actually delegates to browser engine
+ok 2 - immutable plan requires both approvals, and is consumed once; Explorer actually delegates to browser engine
+  ---
+  duration_ms: 8.431117
+  type: 'test'
+  ...
+# Subtest: Pipeline orchestrator sequences Setup, Explorer and independent Reviewer
+ok 3 - Pipeline orchestrator sequences Setup, Explorer and independent Reviewer
+  ---
+  duration_ms: 4.148395
+  type: 'test'
+  ...
+# Subtest: Reviewer checks saved evidence and detects modified graph; no business correctness claim
+ok 4 - Reviewer checks saved evidence and detects modified graph; no business correctness claim
+  ---
+  duration_ms: 2.254195
+  type: 'test'
+  ...
+# Subtest: Reviewer reports partial coverage when links remain unvisited
+ok 5 - Reviewer reports partial coverage when links remain unvisited
+  ---
+  duration_ms: 1.5115
+  type: 'test'
+  ...
+# Subtest: Authoring, enrichment and builder create advisory output without test files; Executor blocked
+ok 6 - Authoring, enrichment and builder create advisory output without test files; Executor blocked
+  ---
+  duration_ms: 2.846602
+  type: 'test'
+  ...
+# Subtest: Local LLM advisory uses loopback endpoint, aggregate data only, validated output
+ok 7 - Local LLM advisory uses loopback endpoint, aggregate data only, validated output
+  ---
+  duration_ms: 0.733031
+  type: 'test'
+  ...
+# Subtest: Agent HTTP interface lists roles, rejects unapproved execution, persists readiness report
+ok 8 - Agent HTTP interface lists roles, rejects unapproved execution, persists readiness report
+  ---
+  duration_ms: 575.307977
+  type: 'test'
+  ...
+# Subtest: cloud consent and selected model required; no silent fallback
+ok 9 - cloud consent and selected model required; no silent fallback
+  ---
+  duration_ms: 1.583285
+  type: 'test'
+  ...
+# Subtest: SDK adapter lists authenticated eligible models, denies all tools, disconnects
+ok 10 - SDK adapter lists authenticated eligible models, denies all tools, disconnects
+  ---
+  duration_ms: 2.404596
+  type: 'test'
+  ...
+# Subtest: Copilot classification permits only enumerated discovery modes
+ok 11 - Copilot classification permits only enumerated discovery modes
+  ---
+  duration_ms: 0.312818
+  type: 'test'
+  ...
+# Subtest: aggregate evidence excludes URLs, raw data, logs and arbitrary fields
+ok 12 - aggregate evidence excludes URLs, raw data, logs and arbitrary fields
+  ---
+  duration_ms: 0.535853
+  type: 'test'
+  ...
+# Subtest: Copilot plan integrates with immutable approved execution and records model
+ok 13 - Copilot plan integrates with immutable approved execution and records model
+  ---
+  duration_ms: 8.358942
+  type: 'test'
+  ...
+# Subtest: failed Copilot request blocks planning without silently switching provider
+ok 14 - failed Copilot request blocks planning without silently switching provider
+  ---
+  duration_ms: 0.303844
+  type: 'test'
+  ...
+# Subtest: target and explicit authorisation validation
+ok 15 - target and explicit authorisation validation
+  ---
+  duration_ms: 4.264205
+  type: 'test'
+  ...
+# Subtest: link selection rejects external, action, query, download and new-window links
+ok 16 - link selection rejects external, action, query, download and new-window links
+  ---
+  duration_ms: 1.128099
+  type: 'test'
+  ...
+# Subtest: automated network guard rejects external and non-read methods
+ok 17 - automated network guard rejects external and non-read methods
+  ---
+  duration_ms: 0.429178
+  type: 'test'
+  ...
+# Subtest: rule planner distinguishes landing and bounded discovery and rejects unsupported work
+ok 18 - rule planner distinguishes landing and bounded discovery and rejects unsupported work
+  ---
+  duration_ms: 1.010848
+  type: 'test'
+  ...
+# Subtest: graph and report preserve observed provenance, escape unsafe markup, and omit unvisited graph nodes
+ok 19 - graph and report preserve observed provenance, escape unsafe markup, and omit unvisited graph nodes
+  ---
+  duration_ms: 2.562576
+  type: 'test'
+  ...
+# Subtest: orchestrator with mock browser observes bounded links and writes evidence
+ok 20 - orchestrator with mock browser observes bounded links and writes evidence
+  ---
+  duration_ms: 5.654938
+  type: 'test'
+  ...
+# Subtest: landing navigation stops at one page even when more links exist
+ok 21 - landing navigation stops at one page even when more links exist
+  ---
+  duration_ms: 1.574062
+  type: 'test'
+  ...
+# Subtest: navigation failure is Blocked, not a successful test result
+ok 22 - navigation failure is Blocked, not a successful test result
+  ---
+  duration_ms: 1.380869
+  type: 'test'
+  ...
+# Subtest: manual login waits for human continuation and then inspects landing
+ok 23 - manual login waits for human continuation and then inspects landing
+  ---
+  duration_ms: 12.569678
+  type: 'test'
+  ...
+# Subtest: cancellation and concurrent-run exclusion
+ok 24 - cancellation and concurrent-run exclusion
+  ---
+  duration_ms: 1.569594
+  type: 'test'
+  ...
+# Subtest: local HTTP interface requires session token and serves GUI/plan
+ok 25 - local HTTP interface requires session token and serves GUI/plan
+  ---
+  duration_ms: 501.630604
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1141.997514

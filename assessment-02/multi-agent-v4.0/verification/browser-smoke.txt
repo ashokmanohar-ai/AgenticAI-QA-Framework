@@ -1,0 +1,1 @@
+v4.0: Live browser navigation not repeated during this build. Prior v3.0 host Chromium attempt was blocked by administrator policy. v4.0 browser orchestration verified with mocked browser only. Windows real navigation pending.
