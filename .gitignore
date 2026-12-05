@@ -1,0 +1,21 @@
+# Local secrets and runtime state
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+*.db
+*.sqlite
+*.sqlite3
+auth-state/
+playwright/.auth/
+test-results/
+playwright-report/
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+.DS_Store
+Thumbs.db
