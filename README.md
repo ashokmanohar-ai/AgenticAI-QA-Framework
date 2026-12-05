@@ -27,6 +27,6 @@ The original published source and historical reports remain available in [Agenti
 
 ## Publication status
 
-This repository currently serves as the consolidated assessment index. The complete user guide and an aggregate historical evidence summary are available. The v4.0 source, presentations and separate UAT executable package must still be imported before this repository can be treated as a standalone runnable distribution. The generic v4.0 console provides bounded browser discovery, graph export and advisory role handlers; it does not automatically generate or execute new customer business tests. Historical results are not new executions.
+This repository currently serves as the consolidated assessment index. The complete user guide and an [aggregate historical evidence summary](execution-evidence/discovery-run-summary.json) are available. The v4.0 source, presentations and separate UAT executable package must still be imported before this repository can be treated as a standalone runnable distribution. The generic v4.0 console provides bounded browser discovery, graph export and advisory role handlers; it does not automatically generate or execute new customer business tests. Historical results are not new executions.
 
 Use synthetic test data only. Do not commit credentials, real environment files, customer data, authenticated browser state or unreviewed execution logs.
