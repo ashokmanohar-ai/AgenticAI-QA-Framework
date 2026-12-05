@@ -1,0 +1,73 @@
+{
+  "provenance": "Selected non-sensitive fields extracted from the supplied historical run JSON; not a new execution. Raw DOM reports and logs excluded.",
+  "runs": [
+    {
+      "id": "2026-12-05T09-38-47-016Z-5855482f",
+      "name": "Pipeline Orchestrator",
+      "status": "Partial",
+      "started": "2026-12-05T09:38:47.018Z",
+      "finished": "2026-12-05T09:39:35.444Z",
+      "discoveryId": "2026-12-05T09-38-47-043Z-ba556a99"
+    },
+    {
+      "id": "2026-12-05T09-42-44-203Z-e305f82d",
+      "name": "Explorer Agent",
+      "status": "Completed",
+      "started": "2026-12-05T09:42:44.203Z",
+      "finished": "2026-12-05T09:43:20.118Z",
+      "discoveryId": "2026-12-05T09-42-44-203Z-e053712e"
+    },
+    {
+      "id": "2026-12-05T09-48-03-830Z-41870f90",
+      "name": "Pipeline Orchestrator",
+      "status": "Partial",
+      "started": "2026-12-05T09:48:03.831Z",
+      "finished": "2026-12-05T09:48:48.451Z",
+      "discoveryId": "2026-12-05T09-48-03-841Z-fa130eb1"
+    },
+    {
+      "id": "2026-12-05T09-50-43-499Z-6330ad8d",
+      "name": "Pipeline Orchestrator",
+      "status": "Partial",
+      "started": "2026-12-05T09:50:43.499Z",
+      "finished": "2026-12-05T09:51:33.695Z",
+      "discoveryId": "2026-12-05T09-50-43-509Z-e010b81e"
+    },
+    {
+      "id": "2026-12-05T09-38-47-043Z-ba556a99",
+      "name": "Bounded discovery",
+      "status": "Completed",
+      "started": "2026-12-05T09:38:47.043Z",
+      "finished": "2026-12-05T09:39:21.434Z",
+      "pages_observed": 10,
+      "blocked_requests": 0
+    },
+    {
+      "id": "2026-12-05T09-42-44-203Z-e053712e",
+      "name": "Bounded discovery",
+      "status": "Completed",
+      "started": "2026-12-05T09:42:44.204Z",
+      "finished": "2026-12-05T09:43:15.153Z",
+      "pages_observed": 10,
+      "blocked_requests": 0
+    },
+    {
+      "id": "2026-12-05T09-48-03-841Z-fa130eb1",
+      "name": "Bounded discovery",
+      "status": "Completed",
+      "started": "2026-12-05T09:48:03.842Z",
+      "finished": "2026-12-05T09:48:34.890Z",
+      "pages_observed": 10,
+      "blocked_requests": 0
+    },
+    {
+      "id": "2026-12-05T09-50-43-509Z-e010b81e",
+      "name": "Bounded discovery",
+      "status": "Completed",
+      "started": "2026-12-05T09:50:43.509Z",
+      "finished": "2026-12-05T09:51:20.461Z",
+      "pages_observed": 10,
+      "blocked_requests": 62
+    }
+  ]
+}
